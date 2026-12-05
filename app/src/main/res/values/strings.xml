@@ -1,0 +1,126 @@
+<resources>
+    <string name="app_name">sritech Sync</string>
+    <string name="app_version_format">Version %1$s</string>
+
+    <!-- Common Actions -->
+    <string name="action_cancel">Cancel</string>
+    <string name="action_create">Create</string>
+    <string name="action_upload">Upload</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_open">Open</string>
+    <string name="action_copy_path">Copy path</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_view">View</string>
+    <string name="action_close">Close</string>
+    <string name="action_save">Save</string>
+    <string name="action_test_connection">Test connection</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_search">Search workspaces</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_sort">Sort workspaces</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_more_options">More options</string>
+    <string name="cd_folder_icon">Workspace</string>
+    <string name="cd_status_connected">Server connected</string>
+    <string name="cd_status_offline">Server offline</string>
+    <string name="cd_status_checking">Checking server connection</string>
+    <string name="cd_camera">Capture photo with camera</string>
+    <string name="cd_gallery">Select photos from gallery</string>
+    <string name="cd_remove_item">Remove from upload queue</string>
+    <string name="cd_upload_done">Upload complete</string>
+    <string name="cd_upload_failed">Upload failed</string>
+    <string name="cd_image_info">Image details</string>
+    <string name="cd_toggle_token">Toggle access token visibility</string>
+    <string name="cd_app_logo">sritech Sync logo</string>
+    <string name="cd_delete_selected">Delete selected images</string>
+    <string name="cd_clear_selection">Clear selection</string>
+
+    <!-- Workspaces Screen -->
+    <string name="folders_title">Workspaces</string>
+    <string name="folders_new_button">New Workspace</string>
+    <string name="folders_search_hint">Filter by workspace name</string>
+    <string name="folders_stat_total">Workspaces</string>
+    <string name="folders_stat_images">Total images</string>
+    <string name="folders_stat_last_upload">Last upload</string>
+    <string name="folders_empty_title">No workspaces</string>
+    <string name="folders_empty_hint">Create a workspace to begin uploading</string>
+    <string name="folders_empty_search_title">No matching workspaces</string>
+    <string name="folders_empty_search_hint">Adjust your filter or clear the search query</string>
+    <string name="folders_sort_name">Name</string>
+    <string name="folders_sort_date">Date updated</string>
+    <string name="folders_sort_count">Image count</string>
+    <string name="folders_path_copied">Server path copied</string>
+    <string name="folders_rename_title">Rename workspace</string>
+    <string name="folders_select_prompt_title">Select a workspace</string>
+    <string name="folders_select_prompt_hint">Choose a workspace on the left to queue uploads or review server images.</string>
+
+    <!-- New Workspace Sheet -->
+    <string name="new_folder_title">New workspace</string>
+    <string name="new_folder_helper">Images will be saved to this workspace directory on the server.</string>
+    <string name="new_folder_label">Workspace name</string>
+    <string name="new_folder_placeholder">e.g. Inspection_North_01</string>
+    <string name="new_folder_server_path_prefix">Server path: /UploadedImages/</string>
+    <string name="new_folder_error_empty">Enter a workspace name</string>
+    <string name="new_folder_error_chars">Remove characters / \\ : * ? \" &lt; &gt; |</string>
+    <string name="new_folder_error_duplicate">A workspace with this name already exists</string>
+
+    <!-- Workspace Detail / Upload -->
+    <string name="detail_tab_upload">Upload</string>
+    <string name="detail_tab_on_server">On Server</string>
+    <string name="detail_camera">Camera</string>
+    <string name="detail_gallery">Gallery</string>
+    <string name="detail_queue_empty_title">Upload queue is empty</string>
+    <string name="detail_queue_empty_hint">Capture photos with the camera or choose files from the gallery.</string>
+    <string name="detail_server_empty_title">No uploaded images</string>
+    <string name="detail_server_empty_hint">Uploaded photos for this workspace will appear here.</string>
+    <string name="detail_status_queued">Queued</string>
+    <string name="detail_status_done">Done</string>
+    <string name="detail_status_failed">Failed</string>
+    <string name="detail_camera_permission_denied">Camera access is disabled. Enable Camera permission in Android Settings to capture photos.</string>
+    <string name="detail_wifi_only_blocked">Wi-Fi only mode is enabled. Connect to Wi-Fi or turn off Wi-Fi only in Settings.</string>
+
+    <!-- Image Viewer -->
+    <string name="viewer_info_title">Image details</string>
+    <string name="viewer_info_size">File size</string>
+    <string name="viewer_info_resolution">Resolution</string>
+    <string name="viewer_info_uploaded">Uploaded</string>
+    <string name="viewer_info_server_path">Server path</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_connection">CONNECTION</string>
+    <string name="settings_section_upload">UPLOAD</string>
+    <string name="settings_section_appearance">APPEARANCE</string>
+    <string name="settings_section_about">ABOUT</string>
+    <string name="settings_server_address">Server address</string>
+    <string name="settings_server_address_placeholder">192.168.1.50</string>
+    <string name="settings_port">Port</string>
+    <string name="settings_port_placeholder">8080</string>
+    <string name="settings_access_token">Access token</string>
+    <string name="settings_access_token_placeholder">Optional bearer token</string>
+    <string name="settings_demo_mode">Local device storage</string>
+    <string name="settings_demo_mode_desc">Store workspaces and converted JPGs locally when no LAN server is connected</string>
+    <string name="settings_compress_images">Compress images</string>
+    <string name="settings_compress_images_desc">Re-encode photos as JPEG before upload</string>
+    <string name="settings_quality">JPEG quality</string>
+    <string name="settings_wifi_only">Wi-Fi only</string>
+    <string name="settings_wifi_only_desc">Pause uploads when connected to cellular data</string>
+    <string name="settings_parallel_uploads">Parallel uploads</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_app_version">App version</string>
+    <string name="settings_server_version">Server version</string>
+    <string name="settings_licenses">Licenses</string>
+    <string name="settings_saved">Saved</string>
+
+    <!-- Actionable Errors -->
+    <string name="error_server_unreachable">Can\'t reach the server. Check that the phone and PC are on the same Wi-Fi.</string>
+    <string name="error_upload_failed">Upload interrupted. Check your network connection and tap Retry.</string>
+    <string name="error_folder_create_failed">Could not create the workspace. Verify the server connection and try again.</string>
+</resources>

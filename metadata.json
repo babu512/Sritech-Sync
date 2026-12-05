@@ -1,0 +1,6 @@
+{
+  "name": "sritech Sync",
+  "description": "Enterprise field-data image uploader for organizing, compressing, and syncing site photos to a local or corporate HTTP server.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
